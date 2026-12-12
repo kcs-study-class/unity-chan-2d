@@ -1,67 +1,67 @@
 fileFormatVersion: 2
-guid: ec72b84887989004eb2dc7dc02d844ef
+guid: 37426dfe5cfb14626a6e1c60f8d927eb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5712414315059725111
-    second: UnityChan_0
+      213: 21300000
+    second: UnityChan_footwork_0
   - first:
-      213: 5980890158178651738
-    second: UnityChan_1
+      213: 21300002
+    second: UnityChan_footwork_1
   - first:
-      213: 8023054339162103584
-    second: UnityChan_2
+      213: 21300004
+    second: UnityChan_footwork_2
   - first:
-      213: 7482928402111833721
-    second: UnityChan_3
+      213: 21300006
+    second: UnityChan_damage1_0
   - first:
-      213: 7044210759789102492
-    second: UnityChan_4
+      213: 21300008
+    second: UnityChan_damage2_0
   - first:
-      213: 2277041772830266462
-    second: UnityChan_5
+      213: 21300010
+    second: UnityChan_run_0
   - first:
-      213: -1206435530048771994
-    second: UnityChan_6
+      213: 21300012
+    second: UnityChan_run_1
   - first:
-      213: -3866970808056520181
-    second: UnityChan_7
+      213: 21300014
+    second: UnityChan_run_2
   - first:
-      213: -2499475194878362857
-    second: UnityChan_8
+      213: 21300016
+    second: UnityChan_run_3
   - first:
-      213: 9176509737776848771
-    second: UnityChan_9
+      213: 21300018
+    second: UnityChan_run_4
   - first:
-      213: 6210006033731599296
-    second: UnityChan_10
+      213: 21300020
+    second: UnityChan_run_5
   - first:
-      213: 6473684323340450062
-    second: UnityChan_11
+      213: 21300022
+    second: UnityChan_run_6
   - first:
-      213: 3595081623339846383
-    second: UnityChan_12
+      213: 21300024
+    second: UnityChan_run_7
   - first:
-      213: -7082203640110261086
-    second: UnityChan_13
+      213: 21300026
+    second: UnityChan_jump_up_0
   - first:
-      213: -848919014055114981
-    second: UnityChan_14
+      213: 21300028
+    second: UnityChan_jump_up_1
   - first:
-      213: 5261032952970624455
-    second: UnityChan_15
+      213: 21300030
+    second: UnityChan_jump_top_0
   - first:
-      213: -5186178761352707991
-    second: UnityChan_16
+      213: 21300032
+    second: UnityChan_jump_top_1
   - first:
-      213: -3460903724910110424
-    second: UnityChan_17
+      213: 21300034
+    second: UnityChan_jump_top_2
   - first:
-      213: 8392872118997555232
-    second: UnityChan_18
+      213: 21300036
+    second: UnityChan_jump_down_0
   - first:
-      213: 7187200083315046113
-    second: UnityChan_19
+      213: 21300038
+    second: UnityChan_jump_down_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -94,7 +94,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -108,7 +108,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -196,441 +196,441 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: UnityChan_0
+      name: UnityChan_footwork_0
       rect:
         serializedVersion: 2
-        x: 16
-        y: 199
-        width: 26
-        height: 42
+        x: 0
+        y: 192
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 733cdfacd82964f40800000000000000
-      internalID: 5712414315059725111
+      spriteID: 2c0f12d15257461cd55e614b82bb5651
+      internalID: 21300000
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_1
+      name: UnityChan_footwork_1
       rect:
         serializedVersion: 2
-        x: 80
-        y: 199
-        width: 26
-        height: 41
+        x: 64
+        y: 192
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a5e4ed629e3600350800000000000000
-      internalID: 5980890158178651738
+      spriteID: 3601a5646ba2f534c343f91e1e77ead5
+      internalID: 21300002
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_2
+      name: UnityChan_footwork_2
       rect:
         serializedVersion: 2
-        x: 144
-        y: 199
-        width: 26
-        height: 41
+        x: 128
+        y: 192
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 02fd96bd96d975f60800000000000000
-      internalID: 8023054339162103584
+      spriteID: 4081307033843cfc91cb6dc858c7a9f7
+      internalID: 21300004
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_3
+      name: UnityChan_damage1_0
       rect:
         serializedVersion: 2
-        x: 201
-        y: 199
-        width: 34
-        height: 42
+        x: 192
+        y: 192
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 976ae874cb3b8d760800000000000000
-      internalID: 7482928402111833721
+      spriteID: e60e45fe459baf83956841b93a9594dc
+      internalID: 21300006
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_4
+      name: UnityChan_damage2_0
       rect:
         serializedVersion: 2
-        x: 269
-        y: 200
-        width: 32
-        height: 45
+        x: 256
+        y: 192
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c95c63c3d5012c160800000000000000
-      internalID: 7044210759789102492
+      spriteID: 2798beded9ac9b4d1e91df5322a98b3d
+      internalID: 21300008
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_5
+      name: UnityChan_run_0
       rect:
         serializedVersion: 2
-        x: 6
-        y: 140
-        width: 40
-        height: 37
+        x: 0
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e5416489d6da99f10800000000000000
-      internalID: 2277041772830266462
+      spriteID: 83d9310d1e1df3933493cc5a788194f3
+      internalID: 21300010
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_6
+      name: UnityChan_run_1
       rect:
         serializedVersion: 2
-        x: 67
-        y: 136
-        width: 40
-        height: 41
+        x: 64
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 66868030741e14fe0800000000000000
-      internalID: -1206435530048771994
+      spriteID: 74e4d0a538a44f3cb5ca2d91e46c4b2f
+      internalID: 21300012
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_7
+      name: UnityChan_run_2
       rect:
         serializedVersion: 2
-        x: 132
-        y: 136
-        width: 38
-        height: 39
+        x: 128
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b026cf4c982c55ac0800000000000000
-      internalID: -3866970808056520181
+      spriteID: 85d215f5da1576e61a02b829527bf369
+      internalID: 21300014
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_8
+      name: UnityChan_run_3
       rect:
         serializedVersion: 2
-        x: 198
-        y: 138
-        width: 36
-        height: 37
+        x: 192
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 71bff549d84105dd0800000000000000
-      internalID: -2499475194878362857
+      spriteID: 546bed2457df02bdc0d5514c71723c4d
+      internalID: 21300016
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_9
+      name: UnityChan_run_4
       rect:
         serializedVersion: 2
-        x: 6
-        y: 76
-        width: 42
-        height: 37
+        x: 0
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 38f1a1ebcf2895f70800000000000000
-      internalID: 9176509737776848771
+      spriteID: c68ca3697592507f5ee1c2b3905e3768
+      internalID: 21300018
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_10
+      name: UnityChan_run_5
       rect:
         serializedVersion: 2
-        x: 67
-        y: 72
-        width: 40
-        height: 41
+        x: 64
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0cbba9de59f5e2650800000000000000
-      internalID: 6210006033731599296
+      spriteID: 2aa7c4f77de5d73f1e1275a7034bf956
+      internalID: 21300020
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_11
+      name: UnityChan_run_6
       rect:
         serializedVersion: 2
-        x: 132
-        y: 72
-        width: 38
-        height: 39
+        x: 128
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e09f8b0d79527d950800000000000000
-      internalID: 6473684323340450062
+      spriteID: b8630384bb1a0e2918030563133fc451
+      internalID: 21300022
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_12
+      name: UnityChan_run_7
       rect:
         serializedVersion: 2
-        x: 198
-        y: 74
-        width: 38
-        height: 37
+        x: 192
+        y: 64
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: feac4b950bb44e130800000000000000
-      internalID: 3595081623339846383
+      spriteID: cecfeb98a998804d5baa979a4e580d7b
+      internalID: 21300024
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_13
+      name: UnityChan_jump_up_0
       rect:
         serializedVersion: 2
-        x: 16
-        y: 4
-        width: 29
-        height: 45
+        x: 0
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2acdf3cff45f6bd90800000000000000
-      internalID: -7082203640110261086
+      spriteID: 713475583ae000c5fe72c3349882aed2
+      internalID: 21300026
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_14
+      name: UnityChan_jump_up_1
       rect:
         serializedVersion: 2
-        x: 80
-        y: 4
-        width: 29
-        height: 45
+        x: 64
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b178b2c87a80834f0800000000000000
-      internalID: -848919014055114981
+      spriteID: e585cde45f1e1210ced3b0f8f4ecead2
+      internalID: 21300028
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_15
+      name: UnityChan_jump_top_0
       rect:
         serializedVersion: 2
-        x: 138
-        y: 6
-        width: 36
-        height: 43
+        x: 128
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7cd3079b891f20940800000000000000
-      internalID: 5261032952970624455
+      spriteID: e11c6accf2d9291648356e1dee0cdbf9
+      internalID: 21300030
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_16
+      name: UnityChan_jump_top_1
       rect:
         serializedVersion: 2
-        x: 201
-        y: 9
-        width: 36
-        height: 40
+        x: 192
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 96085e3e4edf608b0800000000000000
-      internalID: -5186178761352707991
+      spriteID: 5f039000c1566d6412bc94292154484f
+      internalID: 21300032
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_17
+      name: UnityChan_jump_top_2
       rect:
         serializedVersion: 2
-        x: 264
-        y: 7
-        width: 37
-        height: 43
+        x: 256
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 82918ea166668ffc0800000000000000
-      internalID: -3460903724910110424
+      spriteID: 06b424a8b8b285d7670e278ab019e852
+      internalID: 21300034
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_18
+      name: UnityChan_jump_down_0
       rect:
         serializedVersion: 2
-        x: 328
-        y: 4
-        width: 37
-        height: 46
+        x: 320
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 028112299b8797470800000000000000
-      internalID: 8392872118997555232
+      spriteID: 28e7a4081c8f0598de8e779928dee34d
+      internalID: 21300036
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: UnityChan_19
+      name: UnityChan_jump_down_1
       rect:
         serializedVersion: 2
-        x: 392
-        y: 4
-        width: 37
-        height: 46
+        x: 384
+        y: 0
+        width: 64
+        height: 64
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1e6b6a775601eb360800000000000000
-      internalID: 7187200083315046113
+      spriteID: cba04514686de3ebea1320200bab0c09
+      internalID: 21300038
       vertices: []
       indices: 
       edges: []
@@ -649,26 +649,26 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UnityChan_0: 5712414315059725111
-      UnityChan_1: 5980890158178651738
-      UnityChan_10: 6210006033731599296
-      UnityChan_11: 6473684323340450062
-      UnityChan_12: 3595081623339846383
-      UnityChan_13: -7082203640110261086
-      UnityChan_14: -848919014055114981
-      UnityChan_15: 5261032952970624455
-      UnityChan_16: -5186178761352707991
-      UnityChan_17: -3460903724910110424
-      UnityChan_18: 8392872118997555232
-      UnityChan_19: 7187200083315046113
-      UnityChan_2: 8023054339162103584
-      UnityChan_3: 7482928402111833721
-      UnityChan_4: 7044210759789102492
-      UnityChan_5: 2277041772830266462
-      UnityChan_6: -1206435530048771994
-      UnityChan_7: -3866970808056520181
-      UnityChan_8: -2499475194878362857
-      UnityChan_9: 9176509737776848771
+      UnityChan_footwork_0: 21300000
+      UnityChan_footwork_1: 21300002
+      UnityChan_footwork_2: 21300004
+      UnityChan_damage1_0: 21300006
+      UnityChan_damage2_0: 21300008
+      UnityChan_run_0: 21300010
+      UnityChan_run_1: 21300012
+      UnityChan_run_2: 21300014
+      UnityChan_run_3: 21300016
+      UnityChan_run_4: 21300018
+      UnityChan_run_5: 21300020
+      UnityChan_run_6: 21300022
+      UnityChan_run_7: 21300024
+      UnityChan_jump_up_0: 21300026
+      UnityChan_jump_up_1: 21300028
+      UnityChan_jump_top_0: 21300030
+      UnityChan_jump_top_1: 21300032
+      UnityChan_jump_top_2: 21300034
+      UnityChan_jump_down_0: 21300036
+      UnityChan_jump_down_1: 21300038
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

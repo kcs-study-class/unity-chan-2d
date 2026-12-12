@@ -1,12 +1,12 @@
 fileFormatVersion: 2
-guid: c246e6dff5c8d7e40838ccdb979aaa7c
+guid: 0926581c884b5496eaea0bd8ad02ae7f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8998824888050996201
+      213: 21300000
     second: UnityChan_8bit_0
   - first:
-      213: 5390994177579313587
+      213: 21300002
     second: UnityChan_8bit_1
   externalObjects: {}
   serializedVersion: 13
@@ -40,7 +40,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -54,7 +54,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -145,20 +145,20 @@ TextureImporter:
       name: UnityChan_8bit_0
       rect:
         serializedVersion: 2
-        x: 36
-        y: 95
-        width: 19
-        height: 22
+        x: 37
+        y: 96
+        width: 17
+        height: 20
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 71ca6cf2170cd1380800000000000000
-      internalID: -8998824888050996201
+      spriteID: 7739980956d0d9d1d304b07860a0c4f8
+      internalID: 21300000
       vertices: []
       indices: 
       edges: []
@@ -167,20 +167,20 @@ TextureImporter:
       name: UnityChan_8bit_1
       rect:
         serializedVersion: 2
-        x: 90
-        y: 97
-        width: 23
-        height: 21
+        x: 91
+        y: 98
+        width: 21
+        height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3b960dc44a8a0da40800000000000000
-      internalID: 5390994177579313587
+      spriteID: aa74098ef5e6be24375c96c38bdf103c
+      internalID: 21300002
       vertices: []
       indices: 
       edges: []
@@ -199,8 +199,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UnityChan_8bit_0: -8998824888050996201
-      UnityChan_8bit_1: 5390994177579313587
+      UnityChan_8bit_0: 21300000
+      UnityChan_8bit_1: 21300002
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
