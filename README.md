@@ -1,5 +1,10 @@
 # unity-chan-2d
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="LICENSES/UCL3.0/License%20Logo/Others/png/Dark_Silhouette.png">
+  <img src="LICENSES/UCL3.0/License%20Logo/Others/png/Light_Silhouette.png" alt="Licensed under Unity-Chan License" width="140">
+</picture>
+
 Unity 5.x 時代に配布された「UnityChan2D」パッケージを、Unity 6 (6000.3) で動くように移行した授業用プロジェクトです。
 
 ## 動作環境
@@ -55,6 +60,8 @@ GUIText は Canvas (Screen Space - Overlay) 上の TextMeshProUGUI に置き換�
 
 タグ (`DamageObject`)、レイヤー (`Ground`、`Player`)、Sorting Layer (`Coin`、`Block`、`UI`) は元パッケージの設定に合わせて追加しています。
 
+元パッケージは Unity 4.3 形式で、`.meta` がバイナリで入っています。そのため取り込み時に `.meta` が作り直され、GUID とスプライトの分割設定が失われていました。各アセットの GUID と、テクスチャのスプライト分割・Pixels Per Unit・Filter Mode (Point) は、元パッケージの値に戻しています。
+
 ### 移行ツール
 
 元のパッケージから移行し直すときは、メニュー「KTC/UnityChan2D」の項目を番号順に実行します。
@@ -66,5 +73,9 @@ GUIText は Canvas (Screen Space - Overlay) 上の TextMeshProUGUI に置き換�
 ## ライセンス
 
 このリポジトリに含まれるユニティちゃんのデータは「ユニティちゃんライセンス条項」に従います。詳しくは [LICENSE](LICENSE) を読んでください。
+
+- [ユニティちゃんライセンス条項 3.0 (日本語)](LICENSES/UCL3.0/JP_Unity-Chan%20License%20Terms%20and%20Condition_UCL3.0.pdf)
+- [Unity-Chan License Terms and Conditions 3.0 (English)](LICENSES/UCL3.0/EN_Unity-Chan%20License%20Terms%20and%20Condition_UCL3.0.pdf)
+- [ライセンスロゴとガイドライン](LICENSES/UCL3.0/License%20Logo/)
 
 © Unity Technologies Japan/UCL

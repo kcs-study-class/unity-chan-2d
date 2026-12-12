@@ -8,6 +8,12 @@
 
 本データを利用するときは、次の文書を読み、その条件に従ってください。
 
+- LICENSES/UCL3.0/JP_Unity-Chan License Terms and Condition_UCL3.0.pdf
+- LICENSES/UCL3.0/EN_Unity-Chan License Terms and Condition_UCL3.0.pdf (英語版)
+- LICENSES/UCL3.0/License Logo/ (ライセンスロゴとガイドライン)
+
+元パッケージに同梱されていた文書:
+
 - Assets/UnityChan2D/License/ユニティちゃんライセンス条項.pdf
 - Assets/UnityChan2D/License/ユニティちゃんライセンス条項・要約版.pdf
 - Assets/UnityChan2D/License/キャラクター利用のガイドライン.pdf
@@ -18,7 +24,8 @@
 https://unity-chan.com/contents/license_jp/
 
 This repository contains Unity-Chan data provided under the Unity-Chan License
-Terms and Conditions. See the PDF documents in Assets/UnityChan2D/License and
+Terms and Conditions. See the PDF documents in LICENSES/UCL3.0,
+Assets/UnityChan2D/License and
 https://unity-chan.com/contents/license_en/ for details.
 
 --------------------------------------------------------------------------------
