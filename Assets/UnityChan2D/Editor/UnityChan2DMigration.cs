@@ -93,19 +93,19 @@ namespace KTC.UnityChan2D.EditorTools
             }
             EditorBuildSettings.scenes = scenes.ToArray();
 
-            // デモは旧 Input Manager (Input.GetAxis など) を使うので「Both」にする。反映には Editor の再起動が要る。
+            // デモは新 Input System を使うので「Input System Package (New)」にする。反映には Editor の再起動が要る。
             var player = new SerializedObject(AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/ProjectSettings.asset")[0]);
             var handler = player.FindProperty("activeInputHandler");
-            bool needsRestart = handler != null && handler.intValue != 2;
+            bool needsRestart = handler != null && handler.intValue != 1;
             if (needsRestart)
             {
-                handler.intValue = 2;
+                handler.intValue = 1;
                 player.ApplyModifiedPropertiesWithoutUndo();
             }
 
             AssetDatabase.SaveAssets();
             Debug.Log("[UnityChan2DMigration] タグ・レイヤー・Sorting Layer・ビルドシーン・入力方式を設定しました。"
-                      + (needsRestart ? " Active Input Handling を Both に変えたので Editor を再起動してください。" : ""));
+                      + (needsRestart ? " Active Input Handling を Input System Package (New) に変えたので Editor を再起動してください。" : ""));
         }
 
         [MenuItem(MenuRoot + "3. GUIText を TextMeshPro に置き換える")]

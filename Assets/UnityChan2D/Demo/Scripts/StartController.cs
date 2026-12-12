@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using System.Collections;
 
 [RequireComponent(typeof(AudioSource))]
@@ -8,11 +9,11 @@ public class StartController : MonoBehaviour
     public string nextLevel;
 
     [SerializeField]
-    private KeyCode enter = KeyCode.X;
+    private Key enter = Key.X;
 
     void Update()
     {
-        if (Input.GetKeyDown(enter))
+        if (Keyboard.current != null && Keyboard.current[enter].wasPressedThisFrame)
         {
             StartCoroutine(LoadStage());
         }
