@@ -1,0 +1,31 @@
+ユニティちゃんライセンス条項 (Unity-Chan License Terms and Conditions)
+
+© Unity Technologies Japan/UCL
+
+このリポジトリの Assets/UnityChan2D 以下に含まれるユニティちゃんのキャラクター、
+画像、アニメーション、音声、サンプルスクリプトなどのデータ (以下「本データ」) は、
+ユニティちゃんライセンス条項に従って提供されています。
+
+本データを利用するときは、次の文書を読み、その条件に従ってください。
+
+- Assets/UnityChan2D/License/ユニティちゃんライセンス条項.pdf
+- Assets/UnityChan2D/License/ユニティちゃんライセンス条項・要約版.pdf
+- Assets/UnityChan2D/License/キャラクター利用のガイドライン.pdf
+- Assets/UnityChan2D/License/ライセンス表示について.pdf
+- Assets/UnityChan2D/License/ENGLISH/ (英語版)
+
+最新の条項は公式サイトで確認してください。
+https://unity-chan.com/contents/license_jp/
+
+This repository contains Unity-Chan data provided under the Unity-Chan License
+Terms and Conditions. See the PDF documents in Assets/UnityChan2D/License and
+https://unity-chan.com/contents/license_en/ for details.
+
+--------------------------------------------------------------------------------
+
+Unity 6 への移行で追加・変更したスクリプト (Assets/UnityChan2D/Editor 以下の移行ツール、
+および Unity 6 向けの API 置き換え部分) は、本データと同じくユニティちゃんライセンス条項の
+下で扱います。
+
+Assets/UnityChan2D/Demo/Fonts/slkscrb.ttf (Silkscreen Bold) は Jason Kottke 氏によるフォントで、
+フォント作者の配布条件に従います。
