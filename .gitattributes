@@ -1,0 +1,17 @@
+* text=auto
+*.cs text diff=csharp
+*.meta text eol=lf
+*.unity text eol=lf merge=unityyamlmerge
+*.prefab text eol=lf merge=unityyamlmerge
+*.asset text eol=lf merge=unityyamlmerge
+*.anim text eol=lf merge=unityyamlmerge
+*.controller text eol=lf merge=unityyamlmerge
+*.physicsMaterial2D text eol=lf
+*.png binary
+*.psd binary
+*.ai binary
+*.pdf binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
