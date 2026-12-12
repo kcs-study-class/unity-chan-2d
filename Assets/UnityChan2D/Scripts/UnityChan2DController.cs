@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using UnityEngine;
 [RequireComponent(typeof(Animator), typeof(Rigidbody2D), typeof(BoxCollider2D))]
 public class UnityChan2DController : MonoBehaviour
@@ -32,11 +32,11 @@ public class UnityChan2DController : MonoBehaviour
 
         // Rigidbody2D
         m_rigidbody2D.gravityScale = 3.5f;
-        m_rigidbody2D.fixedAngle = true;
+        m_rigidbody2D.freezeRotation = true;
 
         // BoxCollider2D
         m_boxcollier2D.size = new Vector2(1, 2.5f);
-        m_boxcollier2D.center = new Vector2(0, -0.25f);
+        m_boxcollier2D.offset = new Vector2(0, -0.25f);
 
         // Animator
         m_animator.applyRootMotion = false;
@@ -67,10 +67,10 @@ public class UnityChan2DController : MonoBehaviour
             transform.rotation = Quaternion.Euler(rot.x, Mathf.Sign(move) == 1 ? 0 : 180, rot.z);
         }
 
-        m_rigidbody2D.velocity = new Vector2(move * maxSpeed, m_rigidbody2D.velocity.y);
+        m_rigidbody2D.linearVelocity = new Vector2(move * maxSpeed, m_rigidbody2D.linearVelocity.y);
 
         m_animator.SetFloat("Horizontal", move);
-        m_animator.SetFloat("Vertical", m_rigidbody2D.velocity.y);
+        m_animator.SetFloat("Vertical", m_rigidbody2D.linearVelocity.y);
         m_animator.SetBool("isGround", m_isGround);
 
         if (jump && m_isGround)
@@ -107,7 +107,7 @@ public class UnityChan2DController : MonoBehaviour
 
         SendMessage("OnDamage", SendMessageOptions.DontRequireReceiver);
 
-        m_rigidbody2D.velocity = new Vector2(transform.right.x * backwardForce.x, transform.up.y * backwardForce.y);
+        m_rigidbody2D.linearVelocity = new Vector2(transform.right.x * backwardForce.x, transform.up.y * backwardForce.y);
 
         yield return new WaitForSeconds(.2f);
 

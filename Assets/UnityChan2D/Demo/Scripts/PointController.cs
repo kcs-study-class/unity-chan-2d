@@ -1,11 +1,12 @@
-﻿using System;
+using System;
+using TMPro;
 using UnityEngine;
 
 public class PointController : MonoBehaviour
 {
 
-    public GUIText total;
-    public GUIText coin;
+    public TMP_Text total;
+    public TMP_Text coin;
 
     private static PointController m_instance;
 
@@ -15,7 +16,7 @@ public class PointController : MonoBehaviour
         {
             if (m_instance == false)
             {
-                m_instance = FindObjectOfType<PointController>();
+                m_instance = FindFirstObjectByType<PointController>();
             }
             return m_instance;
         }

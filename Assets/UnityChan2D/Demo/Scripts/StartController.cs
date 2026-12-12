@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using System.Collections;
 
 [RequireComponent(typeof(AudioSource))]
@@ -20,7 +20,7 @@ public class StartController : MonoBehaviour
 
     private IEnumerator LoadStage()
     {
-        foreach (AudioSource audioS in FindObjectsOfType<AudioSource>())
+        foreach (AudioSource audioS in FindObjectsByType<AudioSource>(FindObjectsSortMode.None))
         {
             audioS.volume = 0.2f;
         }
@@ -30,6 +30,6 @@ public class StartController : MonoBehaviour
 
         audioSource.Play();
         yield return new WaitForSeconds(audioSource.clip.length + 0.5f);
-        Application.LoadLevel(nextLevel);
+        UnityEngine.SceneManagement.SceneManager.LoadScene(nextLevel);
     }
 }

@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using System.Collections;
 
 [RequireComponent(typeof(AudioSource))]
@@ -11,7 +11,7 @@ public class AudioSourceController : MonoBehaviour
         {
             if (m_instance == null)
             {
-                m_instance = FindObjectOfType<AudioSourceController>();
+                m_instance = FindFirstObjectByType<AudioSourceController>();
 
                 if (m_instance == null)
                 {
@@ -24,6 +24,6 @@ public class AudioSourceController : MonoBehaviour
 
     public void PlayOneShot(AudioClip clip)
     {
-        audio.PlayOneShot(clip);
+        GetComponent<AudioSource>().PlayOneShot(clip);
     }
 }

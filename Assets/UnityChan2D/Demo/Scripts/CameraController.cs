@@ -51,6 +51,6 @@ public class CameraController : MonoBehaviour
 
         yield return new WaitForSeconds(3);
 
-        Application.LoadLevel(nextLevel);
+        UnityEngine.SceneManagement.SceneManager.LoadScene(nextLevel);
     }
 }

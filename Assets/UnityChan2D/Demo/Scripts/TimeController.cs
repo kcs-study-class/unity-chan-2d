@@ -1,5 +1,6 @@
-﻿using UnityEngine;
+using UnityEngine;
 using System.Collections;
+using TMPro;
 
 public class TimeController : MonoBehaviour
 {
@@ -7,7 +8,7 @@ public class TimeController : MonoBehaviour
     [SceneName]
     public string nextLevel;
 
-    public GUIText timer;
+    public TMP_Text timer;
 
    
 
@@ -41,6 +42,6 @@ public class TimeController : MonoBehaviour
 
         yield return new WaitForSeconds(3);
 
-        Application.LoadLevel(nextLevel);
+        UnityEngine.SceneManagement.SceneManager.LoadScene(nextLevel);
     }
 }
