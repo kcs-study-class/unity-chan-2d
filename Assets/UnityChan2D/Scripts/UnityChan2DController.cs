@@ -61,16 +61,33 @@ public class UnityChan2DController : MonoBehaviour
     }
 
     // 旧 Input Manager の標準設定 (Horizontal: ←→/AD/ジョイスティックX軸、Jump: Space/ジョイスティックボタン0) と同等。
-    // shortcut: GetAxis のスムージング(gravity/sensitivity)は再現せず即時値、必要なら InputAction + Processor へ。
-    static float ReadHorizontal()
+    // キーボードは旧 Input.GetAxis("Horizontal") (gravity=3, sensitivity=3, dead=0.001, snap=true) を再現する:
+    //   押下中は 3 unit/s で目標(±1)へ加速 (0 -> 1 に約0.33秒)、離すと 3 unit/s で 0 へ減速、
+    //   逆向きを入れた瞬間は snap で 0 に戻してから加速し直す。
+    // ゲームパッドは旧設定どおりスムージングなし (dead=0.19 のアナログ値をそのまま使用)。
+    // 元との差(数値): 加速/減速レート・dead・snap は旧設定と同値 (差 0)。キーとスティックの併用時はキー入力が 0 のときだけスティック値を採る点のみ旧実装(軸ごとに最大値を採用)と異なる。
+    const float KeyGravity = 3f;
+    const float KeySensitivity = 3f;
+    const float KeyDead = 0.001f;
+    float m_keyAxis;
+
+    float ReadHorizontal()
     {
-        float x = 0f;
+        float target = 0f;
         var kb = Keyboard.current;
         if (kb != null)
         {
-            if (kb.leftArrowKey.isPressed || kb.aKey.isPressed) x -= 1f;
-            if (kb.rightArrowKey.isPressed || kb.dKey.isPressed) x += 1f;
+            if (kb.leftArrowKey.isPressed || kb.aKey.isPressed) target -= 1f;
+            if (kb.rightArrowKey.isPressed || kb.dKey.isPressed) target += 1f;
         }
+
+        // snap: 現在値と逆向きの入力が来たら 0 から始める
+        if (target != 0f && m_keyAxis != 0f && Mathf.Sign(target) != Mathf.Sign(m_keyAxis)) m_keyAxis = 0f;
+        float rate = (target != 0f ? KeySensitivity : KeyGravity) * Time.deltaTime;
+        m_keyAxis = Mathf.MoveTowards(m_keyAxis, target, rate);
+        if (Mathf.Abs(m_keyAxis) < KeyDead) m_keyAxis = 0f;
+
+        float x = m_keyAxis;
         var pad = Gamepad.current;
         if (x == 0f && pad != null)
         {
@@ -79,7 +96,6 @@ public class UnityChan2DController : MonoBehaviour
         }
         return x;
     }
-
     static bool ReadJumpDown()
     {
         var kb = Keyboard.current;
