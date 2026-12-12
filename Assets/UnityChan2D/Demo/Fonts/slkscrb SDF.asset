@@ -82,7 +82,7 @@ MonoBehaviour:
     m_StrikethroughThickness: 1.7142856
     m_TabWidth: 54
   m_Material: {fileID: 8758423913306231509}
-  m_SourceFontFileGUID: b98ee4179529e1147bd77a3bb6e48e4b
+  m_SourceFontFileGUID: 025dd04cabfc64bfc8094b98f02d2774
   m_CreationSettings:
     sourceFontFileName: 
     sourceFontFileGUID: 
@@ -102,7 +102,7 @@ MonoBehaviour:
     fontStyleModifier: 0
     renderMode: 0
     includeFontFeatures: 0
-  m_SourceFontFile: {fileID: 12800000, guid: b98ee4179529e1147bd77a3bb6e48e4b, type: 3}
+  m_SourceFontFile: {fileID: 12800000, guid: 025dd04cabfc64bfc8094b98f02d2774, type: 3}
   m_SourceFontFilePath: 
   m_AtlasPopulationMode: 1
   InternalDynamicOS: 0
