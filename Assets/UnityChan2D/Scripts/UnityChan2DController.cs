@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.InputSystem;
 [RequireComponent(typeof(Animator), typeof(Rigidbody2D), typeof(BoxCollider2D))]
 public class UnityChan2DController : MonoBehaviour
 {
@@ -53,12 +54,39 @@ public class UnityChan2DController : MonoBehaviour
     {
         if (m_state != State.Damaged)
         {
-            float x = Input.GetAxis("Horizontal");
-            bool jump = Input.GetButtonDown("Jump");
+            float x = ReadHorizontal();
+            bool jump = ReadJumpDown();
             Move(x, jump);
         }
     }
 
+    // 旧 Input Manager の標準設定 (Horizontal: ←→/AD/ジョイスティックX軸、Jump: Space/ジョイスティックボタン0) と同等。
+    // shortcut: GetAxis のスムージング(gravity/sensitivity)は再現せず即時値、必要なら InputAction + Processor へ。
+    static float ReadHorizontal()
+    {
+        float x = 0f;
+        var kb = Keyboard.current;
+        if (kb != null)
+        {
+            if (kb.leftArrowKey.isPressed || kb.aKey.isPressed) x -= 1f;
+            if (kb.rightArrowKey.isPressed || kb.dKey.isPressed) x += 1f;
+        }
+        var pad = Gamepad.current;
+        if (x == 0f && pad != null)
+        {
+            float s = pad.leftStick.x.ReadValue();
+            if (Mathf.Abs(s) > 0.19f) x = s;
+        }
+        return x;
+    }
+
+    static bool ReadJumpDown()
+    {
+        var kb = Keyboard.current;
+        var pad = Gamepad.current;
+        return (kb != null && kb.spaceKey.wasPressedThisFrame)
+            || (pad != null && pad.buttonSouth.wasPressedThisFrame);
+    }
     void Move(float move, bool jump)
     {
         if (Mathf.Abs(move) > 0)
