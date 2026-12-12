@@ -15,3 +15,4 @@
 *.mp3 binary
 *.ogg binary
 *.ttf binary
+LICENSES/UCL3.0/** -text
